@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kids Deserve More Than Just 'She’ll Be Right'</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #fdfdfd;
+      color: #222;
+    }
+    header {
+      background: linear-gradient(135deg, #2e7d32, #388e3c);
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: .5rem;
+      font-size: 1.2rem;
+    }
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+    h2 {
+      color: #2e7d32;
+      margin-top: 2rem;
+      border-left: 5px solid #81c784;
+      padding-left: .75rem;
+    }
+    .quote {
+      background: #f1f8e9;
+      border-left: 5px solid #66bb6a;
+      padding: 1rem;
+      margin: 1.5rem 0;
+      font-style: italic;
+    }
+    .stats {
+      background: #eeeeee;
+      padding: 1rem;
+      border-radius: 8px;
+      margin: 2rem 0;
+    }
+    .stats ul {
+      list-style: none;
+      padding: 0;
+    }
+    .stats li::before {
+      content: "✔ ";
+      color: #388e3c;
+    }
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    /* Simple fade-in animation */
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease-out;
+    }
+    [data-animate].visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kids Deserve More Than Just 'She’ll Be Right'</h1>
+    <p>New stats raise red flags on child wellbeing in Australia</p>
+  </header>
+
+  <main>
+    <section data-animate>
+      <h2>The Hard Truth in the Numbers</h2>
+      <p>New data shows <strong>13% of Australians aged 18+ have experienced physical and/or sexual abuse before the age of 15</strong>. More than one in ten. That’s people in your family, your community, your mob. And it’s not just “a long time ago.” These experiences still shape people today—mental health struggles, trust issues, substance use, and cycles of harm.</p>
+    </section>
+
+    <section data-animate>
+      <h2>A Nation of Tough Love? Or Just Too Tough?</h2>
+      <p>Growing up Aussie is often painted as barefoot kids running through sprinklers, eating Milo straight out of the tin, and climbing gum trees till sundown. But for some kids, home wasn’t a playground—it was the danger zone.</p>
+      <div class="quote">“We tell kids to ‘harden up’, but the truth is, they’re already carrying more than they should.” – Aunty Lee, Community Worker</div>
+    </section>
+
+    <section data-animate>
+      <h2>Behind the Laughter</h2>
+      <p>Humour is the Aussie survival kit—we joke about magpies swooping, snakes in the dunny, and even the weather betraying us. But there’s one thing we can’t keep sweeping under the rug: how we treat our kids.</p>
+      <p>Because while we’re laughing about “back in my day we copped a smack and turned out fine,”—well, not everyone did turn out fine. Some turned out anxious. Some turned out traumatised. And some are still trying to heal decades later.</p>
+    </section>
+
+    <section data-animate>
+      <h2>Why It Matters Now</h2>
+      <div class="quote">“Every child should feel safe to dream, not scared to sleep.” – Youth Advocate, Jarrad B.</div>
+      <p>Today’s kids are tomorrow’s leaders. If we want strong voices, deadly mob leading change, and communities that thrive, then protecting our little ones has to come first.</p>
+    </section>
+
+    <section class="stats" data-animate>
+      <h2>The Numbers Don’t Lie</h2>
+      <ul>
+        <li><strong>13%</strong> of Aussies aged 18+ experienced abuse before 15</li>
+        <li>That’s about <strong>1 in 8 people</strong>—look around the dinner table, the classroom, the workplace.</li>
+        <li>Childhood trauma increases the risk of <strong>mental health issues, substance use, and chronic illness</strong> later in life.</li>
+        <li><strong>Early support and safe environments break the cycle.</strong></li>
+      </ul>
+    </section>
+
+    <section data-animate>
+      <h2>What Can Be Done?</h2>
+      <ul>
+        <li><strong>Start the yarns</strong>: Don’t shy away from talking about it. Kids pick up more than we think.</li>
+        <li><strong>Invest in safe spaces</strong>: After-school programs, sport, art, culture—give kids a place to belong.</li>
+        <li><strong>Support survivors</strong>: Healing takes time. Give people the tools, not the shame.</li>
+        <li><strong>Culture is strength</strong>: For mob, connection to culture, Country, and community is one of the best healers.</li>
+      </ul>
+    </section>
+
+    <section data-animate>
+      <h2>Light at the End of the Tunnel</h2>
+      <p>Australia loves a comeback story—we cheer when the underdog wins, when the team bounces back after being down at halftime. Well, this is the biggest comeback story we can write: creating a country where <strong>kids don’t just survive, they thrive</strong>.</p>
+      <p>Because let’s be real—kids are the funniest, most chaotic, and most honest people we’ve got. They deserve a childhood full of scraped knees from footy, not scars from abuse.</p>
+      <div class="quote">“Every child should feel safe to dream, not scared to sleep.”</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>👉 13% isn’t just a number—it’s a wake-up call. Let’s do better for our kids. | © 2025 Deadly Mob News</p>
+  </footer>
+
+  <script>
+    // Simple scroll reveal
+    const elements = document.querySelectorAll('[data-animate]');
+    const revealOnScroll = () => {
+      elements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 50) {
+          el.classList.add('visible');
+        }
+      });
+    };
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+  </script>
+</body>
+</html>
